@@ -79,6 +79,7 @@ Wenn du Sport über Google Play herunterlädst, verarbeitet Google dabei Daten (
 ## 9. Speicherdauer und Löschung
 
 Die Daten bleiben gespeichert, bis du sie löschst. Du kannst jederzeit
+
 - einzelne Trainings, Vorlagen, Übungen oder Körperwerte in der App löschen,
 - alle App-Daten über die Android-Einstellungen („Speicher leeren“) löschen,
 - die App deinstallieren – dabei werden alle Daten entfernt.
