@@ -34,8 +34,10 @@ Wenn du Health Connect in der App verbindest, liest die App – nur mit deiner a
 - **Herzfrequenz** und **Ruhepuls**
 - **Sauerstoffsättigung (SpO2)**
 - **Körpergewicht**
+- **Schritte**
+- **Aktiver Kalorienverbrauch**
 
-**Zweck:** Die Daten werden ausschließlich verwendet, um Trainings deinem Plan zuzuordnen, Puls- und SpO2-Werte bei deinen Trainings und in der Statistik anzuzeigen und dein Gewicht bzw. deinen BMI darzustellen.
+**Zweck:** Die Daten werden ausschließlich verwendet, um Trainings deinem Plan zuzuordnen, Puls- und SpO2-Werte bei deinen Trainings und in der Statistik anzuzeigen dein Gewicht bzw. deinen BMI darzustellen sowie deine Tagesschritte und deinen Kalorienverbrauch anzuzeigen.
 
 Die App **schreibt keine Daten** in Health Connect. Gelesene Daten werden nur lokal in der App gespeichert, **nicht** an den Entwickler oder Dritte übertragen, **nicht** für Werbung verwendet, **nicht** verkauft und **nicht** zur Ermittlung der Kreditwürdigkeit oder für ähnliche Zwecke genutzt.
 
