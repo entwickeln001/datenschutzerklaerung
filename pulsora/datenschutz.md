@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Pulsora“
 
-Stand: 27. November 2026
+Stand: 1. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -11,18 +11,17 @@ E-Mail: entwickeln10@gmail.com
 
 Pulsora speichert alle deine Daten **ausschließlich auf deinem Gerät**. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
 
-Gesundheitsdaten aus Health Connect und Standortdaten werden nur verwendet, wenn du es erlaubst, und nur für die Funktionen der App auf deinem Gerät.
+Gesundheitsdaten aus Health Connect werden nur verwendet, wenn du es erlaubst, und nur für die Funktionen der App auf deinem Gerät. Die App nutzt **keinen Standort**.
 
 ## 3. Welche Daten verarbeitet die App?
 
-Die App verarbeitet nur Daten, die du selbst eingibst, die beim Training entstehen oder die du aus Health Connect freigibst – und zwar lokal auf deinem Gerät:
+Die App verarbeitet nur Daten, die du selbst eingibst oder die du aus Health Connect freigibst – und zwar lokal auf deinem Gerät:
 
 - **Trainingsplanung:** Übungen, Trainingsvorlagen, Wochenplan, Wiederholungsmuster, Uhrzeiten
-- **Trainingsdaten:** Sätze, Wiederholungen, Gewichte, Dauer, Distanz, Tempo, Zwischenzeiten, ob ein Ziel geschafft wurde, persönliche Rekorde, Trainingsserie
+- **Trainingsdaten:** Trainings deiner Uhr aus Health Connect (Dauer, Distanz, Tempo, Puls, Kalorien), ob ein Ziel geschafft wurde, Trainingsserie, langfristige Ziele. Trainings, die mit früheren Versionen der App aufgezeichnet wurden (Sätze, Wiederholungen, Gewichte, Zwischenzeiten), bleiben gespeichert und können angesehen werden.
 - **Profil:** Körpergröße, Körpergewicht und Geburtsjahr (für BMI und Pulszonen) – freiwillig
 - **Gesundheitsdaten aus Health Connect:** siehe Abschnitt 4
-- **Standort:** siehe Abschnitt 5
-- **Einstellungen:** z. B. Uhrzeiten der Erinnerungen, Pausenzeiten
+- **Einstellungen:** z. B. Uhrzeiten der Erinnerungen
 
 Diese Daten verlassen dein Gerät nicht durch die App. Sie werden im privaten App-Speicher abgelegt, auf den andere Apps keinen Zugriff haben.
 
@@ -45,22 +44,15 @@ Die Nutzung von Informationen aus Health Connect hält sich an die Health-Connec
 
 Du kannst die Berechtigungen jederzeit in der Health-Connect-App oder in den Android-Einstellungen widerrufen. Bereits importierte Daten bleiben dann in der App, bis du sie löschst (siehe Abschnitt 9).
 
-## 5. Standort (GPS)
+## 5. Standort
 
-Nur wenn du ein Training mit **GPS-Aufzeichnung** startest, nutzt die App deinen genauen Standort. Dafür fragt Android dich nach der Standortberechtigung („Nur während der Nutzung der App“).
-
-- Der Standort wird **nur während des laufenden Trainings** abgefragt; währenddessen zeigt eine Benachrichtigung an, dass die Aufzeichnung läuft.
-- Die Standortpunkte werden nur verwendet, um **Distanz, Tempo und Zwischenzeiten** zu berechnen. Gespeichert werden nur diese Ergebnisse, **nicht die Strecke bzw. die Koordinaten**.
-- Es findet **keine Standortabfrage im Hintergrund** außerhalb eines von dir gestarteten Trainings statt.
+Die App fragt **keinen Standort** ab und hat keine Standortberechtigung. Trainings werden nicht mehr in der App aufgezeichnet, sondern von deiner Smartwatch-App über Health Connect übernommen (siehe Abschnitt 4).
 
 ## 6. Berechtigungen
 
-- **Benachrichtigungen:** für Trainings-Erinnerungen, die Tagesübersicht und die Anzeige eines laufenden Trainings (Timer, GPS).
+- **Benachrichtigungen:** für Trainings-Erinnerungen und die Tagesübersicht.
 - **Exakte Wecker / Alarme:** damit Erinnerungen pünktlich zur eingestellten Uhrzeit kommen. Sie werden lokal auf dem Gerät geplant.
 - **Neustart erkennen:** damit geplante Erinnerungen auch nach einem Neustart des Geräts funktionieren.
-- **Vordergrunddienst:** damit Pausentimer, Stoppuhr und GPS-Aufzeichnung weiterlaufen, wenn das Display aus ist.
-- **Vibration:** Signal am Ende des Pausentimers.
-- **Standort:** siehe Abschnitt 5.
 - **Health Connect:** siehe Abschnitt 4.
 
 Die App baut **keine** Internetverbindung auf.
@@ -82,7 +74,7 @@ Wenn du Pulsora über Google Play herunterlädst, verarbeitet Google dabei Daten
 
 Die Daten bleiben gespeichert, bis du sie löschst. Du kannst jederzeit
 
-- einzelne Trainings, Vorlagen, Übungen oder Körperwerte in der App löschen,
+- Vorlagen, Übungen, Ziele, Körperwerte und früher in der App aufgezeichnete Trainings einzeln in der App löschen,
 - alle App-Daten über die Android-Einstellungen („Speicher leeren“) löschen,
 - die App deinstallieren – dabei werden alle Daten entfernt.
 
