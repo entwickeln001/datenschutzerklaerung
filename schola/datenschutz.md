@@ -52,7 +52,7 @@ Wenn du in den Android-Einstellungen die Sicherung über dein Google-Konto aktiv
 
 ## 8. Google Play
 
-Wenn du Stundenplan über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
+Wenn du Schola über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
 
 ## 9. Speicherdauer und Löschung
 
