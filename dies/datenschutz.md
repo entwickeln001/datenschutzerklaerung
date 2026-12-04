@@ -1,15 +1,17 @@
-# Datenschutzerklärung für die App „Agendora“
+# Datenschutzerklärung für die App „Dies“
 
 Stand: 1. Dezember 2026
 
+*Die App hieß bis Dezember 2026 „Agendora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
+
 ## 1. Verantwortlicher
 
-Entwickler der App „Agendora“
+Entwickler der App „Dies“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung
 
-Agendora ist ein Kalender mit Aufgaben und Notizen. Alle deine Daten werden **ausschließlich auf deinem Gerät** gespeichert. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Es gibt **keine Synchronisierung** mit Google Kalender oder anderen Diensten. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
+Dies ist ein Kalender mit Aufgaben und Notizen. Alle deine Daten werden **ausschließlich auf deinem Gerät** gespeichert. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Es gibt **keine Synchronisierung** mit Google Kalender oder anderen Diensten. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
 
 ## 3. Welche Daten verarbeitet die App?
 
@@ -36,7 +38,7 @@ Feiertage werden in der App berechnet und nicht aus dem Internet geladen. Alle D
 Nach einer Sprachnachricht wandelt die App die Aufnahme in Text um. Dafür nutzt sie die Spracherkennung von Android:
 
 - Wenn dein Gerät eine **Spracherkennung auf dem Gerät** anbietet, wird diese verwendet – die Aufnahme verlässt dein Gerät dann nicht.
-- Andernfalls verwendet Android den auf deinem Gerät eingestellten **Spracherkennungsdienst** (meist von Google). Dieser kann die Aufnahme zur Erkennung an seine Server senden. Dafür gilt die Datenschutzerklärung des jeweiligen Anbieters (bei Google: https://policies.google.com/privacy). Agendora selbst sendet keine Daten.
+- Andernfalls verwendet Android den auf deinem Gerät eingestellten **Spracherkennungsdienst** (meist von Google). Dieser kann die Aufnahme zur Erkennung an seine Server senden. Dafür gilt die Datenschutzerklärung des jeweiligen Anbieters (bei Google: https://policies.google.com/privacy). Dies selbst sendet keine Daten.
 
 Wenn du das nicht möchtest, kannst du auf Sprachnachrichten verzichten und nur Text verwenden.
 
@@ -54,7 +56,7 @@ Wenn du in den Android-Einstellungen die Sicherung über dein Google-Konto aktiv
 
 ## 8. Google Play
 
-Wenn du Agendora über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
+Wenn du Dies über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
 
 ## 9. Speicherdauer und Löschung
 

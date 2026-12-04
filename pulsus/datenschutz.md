@@ -1,15 +1,17 @@
-# Datenschutzerklärung für die App „Pulsora“
+# Datenschutzerklärung für die App „Pulsus“
 
 Stand: 1. Dezember 2026
 
+*Die App hieß bis Dezember 2026 „Pulsora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
+
 ## 1. Verantwortlicher
 
-Entwickler der App „Pulsora“ (Paketname `com.sport.sportlich`)
+Entwickler der App „Pulsus“ (Paketname `com.sport.sportlich`)
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung
 
-Pulsora speichert alle deine Daten **ausschließlich auf deinem Gerät**. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
+Pulsus speichert alle deine Daten **ausschließlich auf deinem Gerät**. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
 
 Gesundheitsdaten aus Health Connect werden nur verwendet, wenn du es erlaubst, und nur für die Funktionen der App auf deinem Gerät. Die App nutzt **keinen Standort**.
 
@@ -68,7 +70,7 @@ Nur wenn **du** es auslöst, werden Daten aus der App heraus übergeben:
 
 Wenn du in den Android-Einstellungen die Sicherung über dein Google-Konto aktiviert hast, kann Android die App-Daten automatisch in deinem Google-Konto sichern. Dies ist eine Funktion des Betriebssystems, die du in den Geräteeinstellungen steuerst; der Entwickler hat darauf keinen Zugriff.
 
-Wenn du Pulsora über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
+Wenn du Pulsus über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
 
 ## 9. Speicherdauer und Löschung
 

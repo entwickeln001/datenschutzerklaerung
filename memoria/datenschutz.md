@@ -1,15 +1,17 @@
-# Datenschutzerklärung für die App „Memora“
+# Datenschutzerklärung für die App „Memoria“
 
 Stand: 21. November 2026
 
+*Die App hieß bis Dezember 2026 „Memora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
+
 ## 1. Verantwortlicher
 
-Entwickler der App „Memora“
+Entwickler der App „Memoria“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung
 
-Memora speichert alle deine Daten **ausschließlich auf deinem Gerät**. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
+Memoria speichert alle deine Daten **ausschließlich auf deinem Gerät**. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
 
 ## 3. Welche Daten verarbeitet die App?
 
@@ -35,7 +37,7 @@ Nur wenn **du** es auslöst, werden Daten aus der App heraus übergeben:
 
 - **Backup exportieren:** Du wählst selbst, wo die Backup-Datei gespeichert wird (z. B. lokal oder in deinem Cloud-Speicher). Für den gewählten Speicherort gelten die Bedingungen des jeweiligen Anbieters.
 - **Befehls-Anleitung teilen:** Die PDF-Anleitung enthält keine persönlichen Daten.
-- **Text an das Terminal teilen / einfügen:** Texte, die du z. B. aus einer KI-App (Claude, Gemini o. ä.) in Memora teilst oder einfügst, werden nur lokal verarbeitet. Was du an eine KI-App sendest (z. B. Fotos deines Lernmaterials), unterliegt der Datenschutzerklärung dieses Anbieters – Memora ist daran nicht beteiligt.
+- **Text an das Terminal teilen / einfügen:** Texte, die du z. B. aus einer KI-App (Claude, Gemini o. ä.) in Memoria teilst oder einfügst, werden nur lokal verarbeitet. Was du an eine KI-App sendest (z. B. Fotos deines Lernmaterials), unterliegt der Datenschutzerklärung dieses Anbieters – Memoria ist daran nicht beteiligt.
 
 ## 6. Android-Systembackup
 
@@ -43,7 +45,7 @@ Wenn du in den Android-Einstellungen die Sicherung über dein Google-Konto aktiv
 
 ## 7. Google Play
 
-Wenn du Memora über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
+Wenn du Memoria über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: https://policies.google.com/privacy
 
 ## 8. Speicherdauer und Löschung
 

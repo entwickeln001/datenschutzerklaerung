@@ -1,15 +1,17 @@
-# Datenschutzerklärung für die App „Stundenplan“
+# Datenschutzerklärung für die App „Schola“
 
 Stand: 4. Dezember 2026
 
+*Die App hieß bis Dezember 2026 „Stundenplan“. Paketname und Inhalt dieser Erklärung sind unverändert.*
+
 ## 1. Verantwortlicher
 
-Entwickler der App „Stundenplan“
+Entwickler der App „Schola“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung
 
-Stundenplan ist ein Schulplaner für Stundenplan, Hausaufgaben, Klausuren und Noten. Alle deine Daten werden **ausschließlich auf deinem Gerät** gespeichert. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
+Schola ist ein Schulplaner für Stundenplan, Hausaufgaben, Klausuren und Noten. Alle deine Daten werden **ausschließlich auf deinem Gerät** gespeichert. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
 
 ## 3. Welche Daten verarbeitet die App?
 
