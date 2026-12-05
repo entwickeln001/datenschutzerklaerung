@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Schola“
 
-Stand: 4. Dezember 2026
+Stand: 5. Dezember 2026
 
 *Die App hieß bis Dezember 2026 „Stundenplan“. Paketname und Inhalt dieser Erklärung sind unverändert.*
 
@@ -42,9 +42,9 @@ Nur wenn **du** es auslöst, werden Daten aus der App herausgegeben oder in sie 
 - **Daten importieren:** Die App liest nur die Sicherungsdatei, die du ausdrücklich auswählst. Vorher wird automatisch eine Sicherung der aktuellen Daten angelegt.
 - **Anhang öffnen:** Tippst du auf einen Anhang, gibt Android genau diese Datei zum Ansehen an eine App deiner Wahl (z. B. Galerie oder PDF-Anzeige) weiter.
 
-## 6. Weitergabe von Klausuren an Memora (nur auf demselben Gerät)
+## 6. Weitergabe von Klausuren an Memoria (nur auf demselben Gerät)
 
-Ist auf demselben Gerät auch die App „Memora“ desselben Entwicklers installiert, kann Memora die als Klausur markierten Kalendereinträge (Datum, Fach, Titel, Beschreibung) **nur lesen**, um sie dort anzuzeigen. Die Daten verlassen dabei dein Gerät nicht und werden nicht über das Internet übertragen. Andere Apps erhalten keinen Zugriff. Wenn du das nicht möchtest, markiere Termine nicht als Klausur oder installiere Memora nicht.
+Ist auf demselben Gerät auch die App „Memoria“ desselben Entwicklers installiert, kann Memoria die als Klausur markierten Kalendereinträge (Datum, Fach, Titel, Beschreibung) **nur lesen**, um sie dort anzuzeigen. Die Daten verlassen dabei dein Gerät nicht und werden nicht über das Internet übertragen. Andere Apps erhalten keinen Zugriff. Wenn du das nicht möchtest, markiere Termine nicht als Klausur oder installiere Memoria nicht.
 
 ## 7. Android-Systembackup
 
