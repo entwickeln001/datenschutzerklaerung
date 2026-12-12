@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Dies“
 
-Stand: 1. Dezember 2026
+Stand: 12. Dezember 2026
 
 *Die App hieß bis Dezember 2026 „Agendora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
 
@@ -22,6 +22,7 @@ Die App verarbeitet nur Daten, die du selbst eingibst, und zwar lokal auf deinem
 - **Aufgaben:** Listen, Aufgaben, Unteraufgaben, Fälligkeiten, Erinnerungen
 - **Notizen:** Chat-Nachrichten an dich selbst, dauerhafte Notizen und Checklisten, Ordner
 - **Sprachnachrichten:** Audioaufnahmen, die du selbst startest, und der daraus erkannte Text
+- **Fotos:** Fotos, die du in Rezepten oder Chats selbst aufnimmst oder aus deiner Galerie auswählst
 - **Einstellungen:** z. B. Design, Bundesland für Feiertage, Uhrzeit von Erinnerungen, letzte Suchbegriffe
 
 Feiertage werden in der App berechnet und nicht aus dem Internet geladen. Alle Daten liegen im privaten App-Speicher, auf den andere Apps keinen Zugriff haben.
@@ -32,6 +33,7 @@ Feiertage werden in der App berechnet und nicht aus dem Internet geladen. Alle D
 - **Wecker und Erinnerungen (exakte Alarme):** damit Erinnerungen pünktlich zur eingestellten Zeit erscheinen.
 - **Nach Neustart ausführen:** damit geplante Erinnerungen nach einem Neustart des Geräts erhalten bleiben.
 - **Mikrofon:** nur, wenn du in einem Chat eine Sprachnachricht aufnimmst. Die Aufnahme startet und stoppt ausschließlich über den Knopf und dauert höchstens 2 Minuten. Die Audiodatei wird nur im privaten App-Speicher abgelegt.
+- **Kamera und Fotos:** keine eigene Berechtigung. Tippst du auf „Foto aufnehmen“, öffnet Android deine Kamera-App; bei „Aus Galerie wählen“ öffnet sich die Fotoauswahl von Android. Dies erhält nur die Fotos, die du dort ausdrücklich aufnimmst oder auswählst – keinen Zugriff auf deine übrigen Bilder. Die App speichert eine verkleinerte Kopie nur im privaten App-Speicher.
 
 ## 5. Spracherkennung
 
@@ -47,7 +49,7 @@ Wenn du das nicht möchtest, kannst du auf Sprachnachrichten verzichten und nur 
 Nur wenn **du** es auslöst, werden Daten in die App geholt oder aus ihr herausgegeben:
 
 - **Terminal / .ics-Import:** Texte, die du einfügst, und Kalenderdateien (.ics), die du auswählst, werden nur lokal gelesen. Die App erhält nur Zugriff auf die Datei, die du ausdrücklich auswählst.
-- **Backup speichern:** Du wählst selbst, wo die Backup-Datei gespeichert wird (z. B. lokal oder in deinem Cloud-Speicher). Sprachaufnahmen sind nicht im Backup enthalten. Für den gewählten Speicherort gelten die Bedingungen des jeweiligen Anbieters.
+- **Backup speichern:** Du wählst selbst, wo die Backup-Datei gespeichert wird (z. B. lokal oder in deinem Cloud-Speicher). Fotos aus Rezepten und Chats sind im Backup enthalten, Sprachaufnahmen nicht. Für den gewählten Speicherort gelten die Bedingungen des jeweiligen Anbieters.
 - **Links und Telefonnummern:** Tippst du in einer Notiz auf einen Link oder eine Telefonnummer, öffnet Android deinen Browser bzw. die Telefon-App.
 
 ## 7. Android-Systembackup
