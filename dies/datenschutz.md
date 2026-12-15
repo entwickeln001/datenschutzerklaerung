@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Dies“
 
-Stand: 12. Dezember 2026
+Stand: 15. Dezember 2026
 
 *Die App hieß bis Dezember 2026 „Agendora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
 
@@ -11,7 +11,7 @@ E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung
 
-Dies ist ein Kalender mit Aufgaben und Notizen. Alle deine Daten werden **ausschließlich auf deinem Gerät** gespeichert. Die App hat **keine Internet-Berechtigung**, verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste** und gibt **keine Daten an Dritte** weiter. Es gibt **keine Synchronisierung** mit Google Kalender oder anderen Diensten. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.
+Dies ist ein Kalender mit Aufgaben und Notizen. Deine Daten werden **auf deinem Gerät** gespeichert. Die App verwendet **kein Benutzerkonto**, **keine Werbung**, **keine Analyse- oder Tracking-Dienste**, und der Entwickler kann deine Inhalte zu keinem Zeitpunkt lesen. Nur wenn du den **freiwilligen Geräte-Sync** einschaltest, gehen deine Inhalte **Ende-zu-Ende-verschlüsselt** über Google Firebase an deine anderen Geräte (Abschnitt 12). Die **Google-Kalender-Übertragung** liest nur, wenn du sie startest (Abschnitt 13). Die **Smartwatch-App** bekommt ihre Daten per Bluetooth direkt vom Handy (Abschnitt 14).
 
 ## 3. Welche Daten verarbeitet die App?
 
@@ -34,6 +34,8 @@ Feiertage werden in der App berechnet und nicht aus dem Internet geladen. Alle D
 - **Nach Neustart ausführen:** damit geplante Erinnerungen nach einem Neustart des Geräts erhalten bleiben.
 - **Mikrofon:** nur, wenn du in einem Chat eine Sprachnachricht aufnimmst. Die Aufnahme startet und stoppt ausschließlich über den Knopf und dauert höchstens 2 Minuten. Die Audiodatei wird nur im privaten App-Speicher abgelegt.
 - **Kamera und Fotos:** keine eigene Berechtigung. Tippst du auf „Foto aufnehmen“, öffnet Android deine Kamera-App; bei „Aus Galerie wählen“ öffnet sich die Fotoauswahl von Android. Dies erhält nur die Fotos, die du dort ausdrücklich aufnimmst oder auswählst – keinen Zugriff auf deine übrigen Bilder. Die App speichert eine verkleinerte Kopie nur im privaten App-Speicher.
+- **Internet:** nur für den freiwilligen Geräte-Sync (Abschnitt 12). Ohne eingeschalteten Sync baut die App keine Verbindungen auf.
+- **Kalender lesen:** nur, wenn du in den Einstellungen „Aus Google Kalender übernehmen“ startest (Abschnitt 13). Dies verändert nichts in deinem Kalender.
 
 ## 5. Spracherkennung
 
@@ -75,6 +77,18 @@ Die App erhebt keine personenbezogenen Daten beim Entwickler und ist daher auch 
 
 Da der Entwickler keine personenbezogenen Daten von dir erhält oder speichert, können Auskunfts-, Berichtigungs- oder Löschanfragen in der Regel nicht auf beim Entwickler gespeicherte Daten angewendet werden – alle Daten liegen bei dir und unterliegen deiner Kontrolle. Bei Fragen kannst du dich jederzeit an die oben genannte Kontaktadresse wenden. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
 
-## 12. Änderungen
+## 12. Freiwilliger Geräte-Sync
+
+Schaltest du in Einstellungen → Geräte-Sync den Sync ein, werden Termine, Aufgaben, Notizen, Chats, Fotos, Sprachnachrichten sowie Bundesland und Feiertage-Einstellung zwischen bis zu 3 deiner Geräte abgeglichen. Alle Inhalte werden **auf deinem Gerät mit AES-256 verschlüsselt**, bevor sie es verlassen. Der Schlüssel wird nur per QR-Code von Gerät zu Gerät übertragen und ist weder Google noch dem Entwickler bekannt. Als Übermittler dient **Google Firebase** (Google Ireland Ltd.; Cloud Firestore mit Serverstandort Frankfurt, anonyme Anmeldung ohne Name oder E-Mail, App Check zum Schutz vor fremden Apps). Firebase speichert die verschlüsselten Pakete nur, bis deine anderen Geräte sie abgeholt haben, höchstens 30 Tage. Dabei verarbeitet Google technisch notwendige Daten wie eine zufällige Geräte-Kennung, IP-Adresse und Zeitpunkte. Rechtsgrundlage ist deine Einwilligung durch das Einschalten (Art. 6 Abs. 1 lit. a DSGVO); du kannst den Sync jederzeit beenden, deine Daten bleiben dann auf dem Gerät. Datenschutzhinweise von Google: https://firebase.google.com/support/privacy
+
+## 13. Übertragung aus dem Google Kalender
+
+Startest du in den Einstellungen „Aus Google Kalender übernehmen“, liest Dies mit deiner Erlaubnis die von dir ausgewählten Kalender auf deinem Gerät und kopiert Termine und Geburtstage einmalig nach Dies. Dabei werden keine Daten an den Entwickler oder an Google gesendet, und in deinem Google Kalender wird nichts verändert.
+
+## 14. Smartwatch-App
+
+Die Dies-App für Wear-OS-Uhren erhält Termine der nächsten 14 Tage, offene Aufgaben und die von dir ausgewählten Chats und Checklisten direkt per Bluetooth von deinem Handy (Wearable-Schnittstelle von Android). Die Daten werden nur auf der Uhr gespeichert. Für die Spracheingabe auf der Uhr gilt Abschnitt 5 entsprechend.
+
+## 15. Änderungen
 
 Wenn sich die App so ändert, dass weitere Daten verarbeitet werden, wird diese Erklärung angepasst. Das Datum oben zeigt den aktuellen Stand.

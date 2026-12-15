@@ -10,13 +10,13 @@ a{color:var(--accent)} ul{padding-left:1.2rem} .back{display:inline-block;margin
 </style></head><body><main>
 <a class="back" href="../">← Übersicht</a>
 <h1>Datenschutzerklärung für die App „Dies“</h1>
-<p>Stand: 12. Dezember 2026</p>
+<p>Stand: 15. Dezember 2026</p>
 <p><em>Die App hieß bis Dezember 2026 „Agendora“. Paketname und Inhalt dieser Erklärung sind unverändert.</em></p>
 <h2>1. Verantwortlicher</h2>
 <p>Entwickler der App „Dies“</p>
 <p>E-Mail: <a href="mailto:entwickeln10@gmail.com">entwickeln10@gmail.com</a></p>
 <h2>2. Kurzfassung</h2>
-<p>Dies ist ein Kalender mit Aufgaben und Notizen. Alle deine Daten werden <strong>ausschließlich auf deinem Gerät</strong> gespeichert. Die App hat <strong>keine Internet-Berechtigung</strong>, verwendet <strong>kein Benutzerkonto</strong>, <strong>keine Werbung</strong>, <strong>keine Analyse- oder Tracking-Dienste</strong> und gibt <strong>keine Daten an Dritte</strong> weiter. Es gibt <strong>keine Synchronisierung</strong> mit Google Kalender oder anderen Diensten. Der Entwickler erhält zu keinem Zeitpunkt Daten von dir.</p>
+<p>Dies ist ein Kalender mit Aufgaben und Notizen. Deine Daten werden <strong>auf deinem Gerät</strong> gespeichert. Die App verwendet <strong>kein Benutzerkonto</strong>, <strong>keine Werbung</strong>, <strong>keine Analyse- oder Tracking-Dienste</strong>, und der Entwickler kann deine Inhalte zu keinem Zeitpunkt lesen. Nur wenn du den <strong>freiwilligen Geräte-Sync</strong> einschaltest, gehen deine Inhalte <strong>Ende-zu-Ende-verschlüsselt</strong> über Google Firebase an deine anderen Geräte (Abschnitt 12). Die <strong>Google-Kalender-Übertragung</strong> liest nur, wenn du sie startest (Abschnitt 13). Die <strong>Smartwatch-App</strong> bekommt ihre Daten per Bluetooth direkt vom Handy (Abschnitt 14).</p>
 <h2>3. Welche Daten verarbeitet die App?</h2>
 <p>Die App verarbeitet nur Daten, die du selbst eingibst, und zwar lokal auf deinem Gerät:</p>
 <ul>
@@ -36,6 +36,8 @@ a{color:var(--accent)} ul{padding-left:1.2rem} .back{display:inline-block;margin
 <li><strong>Nach Neustart ausführen:</strong> damit geplante Erinnerungen nach einem Neustart des Geräts erhalten bleiben.</li>
 <li><strong>Mikrofon:</strong> nur, wenn du in einem Chat eine Sprachnachricht aufnimmst. Die Aufnahme startet und stoppt ausschließlich über den Knopf und dauert höchstens 2 Minuten. Die Audiodatei wird nur im privaten App-Speicher abgelegt.</li>
 <li><strong>Kamera und Fotos:</strong> keine eigene Berechtigung. Tippst du auf „Foto aufnehmen“, öffnet Android deine Kamera-App; bei „Aus Galerie wählen“ öffnet sich die Fotoauswahl von Android. Dies erhält nur die Fotos, die du dort ausdrücklich aufnimmst oder auswählst – keinen Zugriff auf deine übrigen Bilder. Die App speichert eine verkleinerte Kopie nur im privaten App-Speicher.</li>
+<li><strong>Internet:</strong> nur für den freiwilligen Geräte-Sync (Abschnitt 12). Ohne eingeschalteten Sync baut die App keine Verbindungen auf.</li>
+<li><strong>Kalender lesen:</strong> nur, wenn du in den Einstellungen „Aus Google Kalender übernehmen“ startest (Abschnitt 13). Dies verändert nichts in deinem Kalender.</li>
 </ul>
 <h2>5. Spracherkennung</h2>
 <p>Nach einer Sprachnachricht wandelt die App die Aufnahme in Text um. Dafür nutzt sie die Spracherkennung von Android:</p>
@@ -66,6 +68,12 @@ a{color:var(--accent)} ul{padding-left:1.2rem} .back{display:inline-block;margin
 <p>Die App erhebt keine personenbezogenen Daten beim Entwickler und ist daher auch für Jugendliche ohne Registrierung nutzbar.</p>
 <h2>11. Deine Rechte</h2>
 <p>Da der Entwickler keine personenbezogenen Daten von dir erhält oder speichert, können Auskunfts-, Berichtigungs- oder Löschanfragen in der Regel nicht auf beim Entwickler gespeicherte Daten angewendet werden – alle Daten liegen bei dir und unterliegen deiner Kontrolle. Bei Fragen kannst du dich jederzeit an die oben genannte Kontaktadresse wenden. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
-<h2>12. Änderungen</h2>
+<h2>12. Freiwilliger Geräte-Sync</h2>
+<p>Schaltest du in Einstellungen → Geräte-Sync den Sync ein, werden Termine, Aufgaben, Notizen, Chats, Fotos, Sprachnachrichten sowie Bundesland und Feiertage-Einstellung zwischen bis zu 3 deiner Geräte abgeglichen. Alle Inhalte werden <strong>auf deinem Gerät mit AES-256 verschlüsselt</strong>, bevor sie es verlassen. Der Schlüssel wird nur per QR-Code von Gerät zu Gerät übertragen und ist weder Google noch dem Entwickler bekannt. Als Übermittler dient <strong>Google Firebase</strong> (Google Ireland Ltd.; Cloud Firestore mit Serverstandort Frankfurt, anonyme Anmeldung ohne Name oder E-Mail, App Check zum Schutz vor fremden Apps). Firebase speichert die verschlüsselten Pakete nur, bis deine anderen Geräte sie abgeholt haben, höchstens 30 Tage. Dabei verarbeitet Google technisch notwendige Daten wie eine zufällige Geräte-Kennung, IP-Adresse und Zeitpunkte. Rechtsgrundlage ist deine Einwilligung durch das Einschalten (Art. 6 Abs. 1 lit. a DSGVO); du kannst den Sync jederzeit beenden, deine Daten bleiben dann auf dem Gerät. Datenschutzhinweise von Google: https://firebase.google.com/support/privacy</p>
+<h2>13. Übertragung aus dem Google Kalender</h2>
+<p>Startest du in den Einstellungen „Aus Google Kalender übernehmen“, liest Dies mit deiner Erlaubnis die von dir ausgewählten Kalender auf deinem Gerät und kopiert Termine und Geburtstage einmalig nach Dies. Dabei werden keine Daten an den Entwickler oder an Google gesendet, und in deinem Google Kalender wird nichts verändert.</p>
+<h2>14. Smartwatch-App</h2>
+<p>Die Dies-App für Wear-OS-Uhren erhält Termine der nächsten 14 Tage, offene Aufgaben und die von dir ausgewählten Chats und Checklisten direkt per Bluetooth von deinem Handy (Wearable-Schnittstelle von Android). Die Daten werden nur auf der Uhr gespeichert. Für die Spracheingabe auf der Uhr gilt Abschnitt 5 entsprechend.</p>
+<h2>15. Änderungen</h2>
 <p>Wenn sich die App so ändert, dass weitere Daten verarbeitet werden, wird diese Erklärung angepasst. Das Datum oben zeigt den aktuellen Stand.</p>
 </main></body></html>
