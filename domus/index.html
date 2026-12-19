@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Domus – Datenschutzerklärung</title>
+<style>
+:root{--bg:#f8fafe;--fg:#1b1c20;--accent:#1D5C63}
+@media (prefers-color-scheme:dark){:root{--bg:#141518;--fg:#eaecf2;--accent:#7FC4CB}}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Roboto,sans-serif;margin:0;padding:24px 16px}
+main{max-width:720px;margin:0 auto} h1{color:var(--accent);font-size:1.6rem;line-height:1.3} h2{color:var(--accent);font-size:1.15rem;margin-top:2rem}
+a{color:var(--accent)} ul{padding-left:1.2rem} .back{display:inline-block;margin-bottom:8px}
+</style></head><body><main>
+<a class="back" href="../">← Übersicht</a>
+<h1>Datenschutzerklärung für die App „Domus“</h1>
+<p>Stand: 19. Dezember 2026</p>
+<h2>1. Verantwortlicher</h2>
+<p>Entwickler der App „Domus“</p>
+<p>E-Mail: <a href="mailto:entwickeln10@gmail.com">entwickeln10@gmail.com</a></p>
+<h2>2. Kurzfassung</h2>
+<p>Domus ist eine Smart-Home-App für dein Heimnetz (WLED, Hyperion, Tapo-Steckdosen). Die App verwendet <strong>kein Benutzerkonto</strong>, <strong>keine Werbung</strong>, <strong>keine Analyse- oder Tracking-Dienste</strong> und gibt <strong>keine Daten an Dritte weiter</strong>. Der Entwickler kann deine Daten zu keinem Zeitpunkt lesen. Deine Daten liegen <strong>verschlüsselt auf deinem Handy</strong> und – freiwillig – auf <strong>deinem eigenen Raspberry-Pi-Server</strong> zu Hause. Geräte im lokalen Netz spricht die App direkt an.</p>
+<h2>3. Welche Daten verarbeitet die App?</h2>
+<p>Die App verarbeitet nur Daten, die du selbst eingibst oder die deine Geräte im Heimnetz liefern:</p>
+<ul>
+<li><strong>Geräte:</strong> Name, Typ und IP-Adresse deiner Geräte im Heimnetz (z. B. WLED, Hyperion, Tapo-Steckdosen) sowie deren aktueller Zustand</li>
+<li><strong>Szenen und Zeitpläne:</strong> von dir angelegte Szenen, Automationen und Zeitpläne</li>
+<li><strong>Zugangsdaten:</strong> Tapo-Zugang (E-Mail und Passwort deines Tapo-Kontos, nur damit die App die Steckdosen im lokalen Netz ansprechen kann) und der APP_KEY deines eigenen Servers</li>
+<li><strong>Server-Daten (nur mit eigenem Pi):</strong> Sensor-Messwerte, Protokoll, Speicher- und Backup-Übersicht, Pi-hole-Statistik</li>
+<li><strong>Einstellungen:</strong> z. B. Design, Verbindungsmodus, Grenzwerte, Auswahl für die Uhr</li>
+</ul>
+<p>Zugangsdaten werden auf dem Handy verschlüsselt gespeichert (Android Keystore). Alle Daten liegen im privaten App-Speicher, auf den andere Apps keinen Zugriff haben. Es gibt keine Konten und keine Anmeldung beim Entwickler.</p>
+<h2>4. Verbindungen der App</h2>
+<ul>
+<li><strong>Geräte im lokalen Netz:</strong> Domus spricht WLED, Hyperion und Tapo-Steckdosen direkt im Heimnetz an. Die Tapo-Steckdosen werden <strong>lokal</strong> gesteuert, <strong>nicht über die TP-Link-Cloud</strong>. Diese lokalen Verbindungen laufen teils unverschlüsselt (HTTP), bleiben aber im Heimnetz.</li>
+<li><strong>Eigener Raspberry-Pi-Server (optional):</strong> Wenn du Adresse und APP_KEY deines Servers einträgst, verbindet sich die App mit ihm – im Heimnetz oder über Tailscale (ein privates VPN, das du selbst einrichtest; es gelten die Bedingungen von Tailscale). Auf dem Server werden deine Einstellungen, Szenen, Zeitpläne und Messwerte abgeglichen und gesichert. Der Server gehört dir; der Entwickler hat darauf keinen Zugriff.</li>
+<li><strong>Gerätesuche:</strong> Zum Finden von Geräten sendet die App Anfragen im lokalen Netz (Multicast/Broadcast, z. B. mDNS).</li>
+<li><strong>Ohne Pi-Server</strong> verlassen deine Daten das Heimnetz nicht. Domus selbst baut keine Verbindung zu Servern des Entwicklers oder zu Werbe- oder Analysediensten auf.</li>
+</ul>
+<h2>5. Berechtigungen</h2>
+<ul>
+<li><strong>Internet / Netzwerkstatus / WLAN-Status:</strong> für die Verbindung zu deinen Geräten im Heimnetz und zu deinem Server.</li>
+<li><strong>Zugriff auf das lokale Netz und Multicast:</strong> um Geräte im Heimnetz zu suchen und direkt anzusprechen.</li>
+<li><strong>Benachrichtigungen:</strong> z. B. Vorwarnung vor der Pi-Abschaltung oder Hinweise zu Geräten. Sie werden lokal erzeugt.</li>
+<li><strong>Wecker und Erinnerungen (exakte Alarme):</strong> damit die Vorwarnung pünktlich erscheint.</li>
+<li><strong>Nach Neustart ausführen:</strong> damit geplante Vorwarnungen nach einem Neustart erhalten bleiben.</li>
+</ul>
+<h2>6. Uhr-App (Wear OS)</h2>
+<p>Die Domus-App für Wear-OS-Uhren erhält den Pi-Status, Geräte, Szenen und die gewählten Schnellschalter vom Handy über die Wearable Data Layer von Google (Bluetooth bzw. WLAN zwischen deinen eigenen Geräten). Befehle von der Uhr (z. B. Schalten) gehen den gleichen Weg zurück an das Handy, das sie ausführt. Die Daten werden nur auf der Uhr gespeichert.</p>
+<h2>7. Weitergabe</h2>
+<p>Es erfolgt keine Weitergabe an Dritte. Die App enthält keine Werbung, keine Analyse-, Absturz- oder Tracking-Bibliotheken.</p>
+<h2>8. Google Play</h2>
+<p>Wenn du Domus über Google Play herunterlädst, verarbeitet Google dabei Daten (z. B. für Download und Absturzberichte, sofern du diese in Android erlaubst). Hierfür ist Google verantwortlich: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2>9. Speicherdauer und Löschung</h2>
+<p>Die Daten bleiben gespeichert, bis du sie löschst. Du kannst jederzeit</p>
+<ul>
+<li>Geräte, Szenen, Zeitpläne und Zugänge in der App löschen,</li>
+<li>alle App-Daten über die Android-Einstellungen („Speicher leeren“) löschen,</li>
+<li>die App deinstallieren – dabei werden alle Daten auf dem Handy entfernt.</li>
+</ul>
+<p>Daten auf deinem eigenen Pi-Server löschst du dort selbst.</p>
+<h2>10. Kinder und Jugendliche</h2>
+<p>Die App erhebt keine personenbezogenen Daten beim Entwickler und ist daher auch für Jugendliche ohne Registrierung nutzbar.</p>
+<h2>11. Deine Rechte</h2>
+<p>Da der Entwickler keine personenbezogenen Daten von dir erhält oder speichert, können Auskunfts-, Berichtigungs- oder Löschanfragen in der Regel nicht auf beim Entwickler gespeicherte Daten angewendet werden – alle Daten liegen bei dir und unterliegen deiner Kontrolle. Bei Fragen kannst du dich jederzeit an die oben genannte Kontaktadresse wenden. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.</p>
+<h2>12. Änderungen</h2>
+<p>Wenn sich die App so ändert, dass weitere Daten verarbeitet werden, wird diese Erklärung angepasst. Das Datum oben zeigt den aktuellen Stand.</p>
+</main></body></html>

@@ -10,6 +10,7 @@ https://entwickeln001.github.io/datenschutzerklaerung/
 | Dies | [`agendora/`](https://entwickeln001.github.io/datenschutzerklaerung/dies/) | `agendora/datenschutz.md` |
 | Ziffernblatt | [`ziffernblatt/`](https://entwickeln001.github.io/datenschutzerklaerung/ziffernblatt/) | `ziffernblatt/datenschutz.md` |
 | Pulsus | [`pulsora/`](https://entwickeln001.github.io/datenschutzerklaerung/pulsus/) | `pulsora/datenschutz.md` |
+| Domus | [`domus/`](https://entwickeln001.github.io/datenschutzerklaerung/domus/) | `domus/datenschutz.md` |
 
 Die Markdown-Originale liegen auch in den App-Repos unter `docs/play-store/datenschutz.md`.
 Bei Änderungen beide Stellen (MD + HTML) aktualisieren und das Datum „Stand“ anpassen.
