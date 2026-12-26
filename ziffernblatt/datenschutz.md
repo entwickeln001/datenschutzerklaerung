@@ -1,6 +1,6 @@
 # Datenschutzerklärung für das Ziffernblatt „Ziffernblatt – Digital Grün“
 
-Stand: 15. Dezember 2026
+Stand: 26. Dezember 2026
 
 ## 1. Verantwortlicher
 
@@ -17,7 +17,7 @@ Alle Werte werden nur auf dem Display deiner Uhr angezeigt und nicht gespeichert
 
 - **Von der Uhr:** Uhrzeit, Datum, Tag des Jahres, Kalenderwoche, Akkustand
 - **Herzfrequenz:** der aktuelle Wert des Pulssensors deiner Uhr
-- **Komplikationen:** kleine Anzeigen, deren Inhalt von anderen Apps auf deiner Uhr kommt (z. B. nächster Termin, Wetter, UV-Index, Sonnenauf- und -untergang, Mondphase, zweite Zeitzone). Welche App eine Komplikation füllt, wählst du selbst über „Ziffernblatt bearbeiten“. Für diese Daten ist die jeweilige App verantwortlich, das Ziffernblatt zeigt sie nur an.
+- **Komplikationen:** kleine Anzeigen, deren Inhalt von anderen Apps auf deiner Uhr kommt (z. B. Termine und Aufgaben, Heimserver-Zustand, Wetter, UV-Index, Sonnenauf- und -untergang, Mondphase, zweite Zeitzone). Welche App eine Komplikation füllt, wählst du selbst über „Ziffernblatt bearbeiten“. Für diese Daten ist die jeweilige App verantwortlich, das Ziffernblatt zeigt sie nur an.
 
 Deine Auswahl der Komplikationen speichert Wear OS selbst als Einstellung des Ziffernblatts auf der Uhr.
 
