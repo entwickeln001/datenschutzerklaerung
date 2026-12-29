@@ -20,13 +20,14 @@ Die App verarbeitet nur Daten, die du selbst eingibst oder die deine Geräte im 
 - **Zugangsdaten:** Tapo-Zugang (E-Mail und Passwort deines Tapo-Kontos, nur damit die App die Steckdosen im lokalen Netz ansprechen kann) und der APP_KEY deines eigenen Servers
 - **Server-Daten (nur mit eigenem Pi):** Sensor-Messwerte, Protokoll, Speicher- und Backup-Übersicht, Pi-hole-Statistik
 - **Einstellungen:** z. B. Design, Verbindungsmodus, Grenzwerte, Auswahl für die Uhr
+- **Erinnerungen:** Erinnerungen (Abstände) und – nur auf dem Handy – Kaufdatum und Name der Backup-Festplatte
 
 Zugangsdaten werden auf dem Handy verschlüsselt gespeichert (Android Keystore). Alle Daten liegen im privaten App-Speicher, auf den andere Apps keinen Zugriff haben. Es gibt keine Konten und keine Anmeldung beim Entwickler.
 
 ## 4. Verbindungen der App
 
 - **Geräte im lokalen Netz:** Domus spricht WLED, Hyperion und Tapo-Steckdosen direkt im Heimnetz an. Die Tapo-Steckdosen werden **lokal** gesteuert, **nicht über die TP-Link-Cloud**. Diese lokalen Verbindungen laufen teils unverschlüsselt (HTTP), bleiben aber im Heimnetz.
-- **Eigener Raspberry-Pi-Server (optional):** Wenn du Adresse und APP_KEY deines Servers einträgst, verbindet sich die App mit ihm – im Heimnetz oder über Tailscale (ein privates VPN, das du selbst einrichtest; es gelten die Bedingungen von Tailscale). Auf dem Server werden deine Einstellungen, Szenen, Zeitpläne und Messwerte abgeglichen und gesichert. Der Server gehört dir; der Entwickler hat darauf keinen Zugriff.
+- **Eigener Raspberry-Pi-Server (optional):** Wenn du Adresse und APP_KEY deines Servers einträgst, verbindet sich die App mit ihm – im Heimnetz oder über Tailscale (ein privates VPN, das du selbst einrichtest; es gelten die Bedingungen von Tailscale). Auf dem Server werden deine Einstellungen, Szenen, Zeitpläne und Messwerte abgeglichen und gesichert. Beim Abgleich gehen auch der Tapo-Zugang (E-Mail und Passwort) und Hyperion-Tokens an deinen eigenen Pi, damit dieser die Geräte schalten kann. Auf dem Handy sind sie verschlüsselt gespeichert; die Übertragung im Heimnetz läuft je nach Einrichtung unverschlüsselt (HTTP), über Tailscale verschlüsselt. Der Server gehört dir; der Entwickler hat darauf keinen Zugriff.
 - **Gerätesuche:** Zum Finden von Geräten sendet die App Anfragen im lokalen Netz (Multicast/Broadcast, z. B. mDNS).
 - **Ohne Pi-Server** verlassen deine Daten das Heimnetz nicht. Domus selbst baut keine Verbindung zu Servern des Entwicklers oder zu Werbe- oder Analysediensten auf.
 
