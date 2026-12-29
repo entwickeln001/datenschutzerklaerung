@@ -1,12 +1,12 @@
 # Datenschutzerklärung für die App „Dies“
 
-Stand: 15. Dezember 2026
+Stand: 29. Dezember 2026
 
 *Die App hieß bis Dezember 2026 „Agendora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
 
 ## 1. Verantwortlicher
 
-Entwickler der App „Dies“
+Plurania – Entwickler der App „Dies“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung

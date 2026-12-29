@@ -1,10 +1,10 @@
 # Datenschutzerklärung für die App „Domus“
 
-Stand: 19. Dezember 2026
+Stand: 29. Dezember 2026
 
 ## 1. Verantwortlicher
 
-Entwickler der App „Domus“
+Plurania – Entwickler der App „Domus“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung

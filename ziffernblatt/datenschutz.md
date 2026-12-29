@@ -1,10 +1,10 @@
 # Datenschutzerklärung für das Ziffernblatt „Ziffernblatt – Digital Grün“
 
-Stand: 26. Dezember 2026
+Stand: 29. Dezember 2026
 
 ## 1. Verantwortlicher
 
-Entwickler des Ziffernblatts „Ziffernblatt – Digital Grün“
+Plurania – Entwickler des Ziffernblatts „Ziffernblatt – Digital Grün“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung

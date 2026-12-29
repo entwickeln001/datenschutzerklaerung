@@ -1,10 +1,10 @@
 # Datenschutzerklärung für die App „Rabenfeste“
 
-Stand: 8. Dezember 2026
+Stand: 29. Dezember 2026
 
 ## 1. Verantwortlicher
 
-Entwickler der App „Rabenfeste“
+Plurania – Entwickler der App „Rabenfeste“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung

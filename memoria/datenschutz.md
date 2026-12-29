@@ -1,12 +1,12 @@
 # Datenschutzerklärung für die App „Memoria“
 
-Stand: 21. November 2026
+Stand: 29. Dezember 2026
 
 *Die App hieß bis Dezember 2026 „Memora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
 
 ## 1. Verantwortlicher
 
-Entwickler der App „Memoria“
+Plurania – Entwickler der App „Memoria“
 E-Mail: entwickeln10@gmail.com
 
 ## 2. Kurzfassung
