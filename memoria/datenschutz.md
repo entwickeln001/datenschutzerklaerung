@@ -1,8 +1,8 @@
 # Datenschutzerklärung für die App „Memoria“
 
-Stand: 29. Dezember 2026
+Stand: 30. Dezember 2026
 
-*Die App hieß bis Dezember 2026 „Memora“. Paketname und Inhalt dieser Erklärung sind unverändert.*
+*Die App hieß bis Dezember 2026 „Memora“. Der Paketname ist unverändert.*
 
 ## 1. Verantwortlicher
 
@@ -15,11 +15,12 @@ Memoria speichert alle deine Daten **ausschließlich auf deinem Gerät**. Die Ap
 
 ## 3. Welche Daten verarbeitet die App?
 
-Die App verarbeitet nur Daten, die du selbst eingibst oder erzeugst, und zwar lokal auf deinem Gerät:
+Die App verarbeitet nur Daten, die du selbst eingibst oder erzeugst, und – falls du auch Schola nutzt – deine Klausuren aus Schola. Das alles geschieht lokal auf deinem Gerät:
 
-- **Lerninhalte:** Fächer, Themen, Karteikarten, Vokabeln, Quizfragen, Lückentexte
+- **Lerninhalte:** Fächer, Themen, Karteikarten, Vokabeln, Quizfragen, Lückentexte, Klausurtermine
 - **Bilder:** Fotos oder Grafiken, die du für „Bild beschriften“ aus der Kamera oder Galerie auswählst. Die App erhält nur Zugriff auf die Bilder, die du ausdrücklich auswählst. Eine Kopie wird im privaten Speicherbereich der App abgelegt.
 - **Lernfortschritt:** Antworten (richtig/falsch), Zeitpunkte, Lerndauer, Testergebnisse, Lernserie
+- **Klausuren aus Schola:** Ist auf demselben Gerät auch die App „Schola“ desselben Entwicklers installiert, liest Memoria die dort als Klausur markierten Kalendereinträge (Datum, Fach, Titel, Beschreibung) und schlägt sie dir vor. In Memoria gespeichert wird eine Klausur erst, wenn du sie übernimmst. Memoria ändert nichts in Schola, und die Daten verlassen dabei dein Gerät nicht. Wenn du das nicht möchtest, markiere Termine in Schola nicht als Klausur.
 - **Einstellungen:** z. B. Uhrzeit der Erinnerungen
 
 Diese Daten verlassen dein Gerät nicht durch die App. Sie werden im privaten App-Speicher abgelegt, auf den andere Apps keinen Zugriff haben.
