@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Rabenfeste“
 
-Stand: 29. Dezember 2026
+Stand: 1. Januar 2027
 
 ## 1. Verantwortlicher
 
@@ -47,7 +47,9 @@ Die Daten bleiben gespeichert, bis du sie löschst. Du kannst jederzeit
 
 - einzelne Spielstände in der App löschen,
 - alle App-Daten über die Android-Einstellungen („Speicher leeren“) löschen,
-- die App deinstallieren – dabei werden alle Daten entfernt.
+- die App deinstallieren – dabei werden alle Daten auf dem Gerät entfernt.
+
+Ist die Android-Sicherung eingeschaltet (Abschnitt 6), kann Android nach einer Neuinstallation die zuletzt gesicherten Spielstände wiederherstellen. Diese Kopie in deinem Google-Konto löschst du über die Google-Sicherungseinstellungen deines Geräts.
 
 ## 9. Altersfreigabe
 
