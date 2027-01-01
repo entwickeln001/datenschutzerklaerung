@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die App „Domus“
 
-Stand: 29. Dezember 2026
+Stand: 1. Januar 2027
 
 ## 1. Verantwortlicher
 
@@ -16,10 +16,10 @@ Domus ist eine Smart-Home-App für dein Heimnetz (WLED, Hyperion, Tapo-Steckdose
 Die App verarbeitet nur Daten, die du selbst eingibst oder die deine Geräte im Heimnetz liefern:
 
 - **Geräte:** Name, Typ und IP-Adresse deiner Geräte im Heimnetz (z. B. WLED, Hyperion, Tapo-Steckdosen) sowie deren aktueller Zustand
-- **Szenen und Zeitpläne:** von dir angelegte Szenen, Automationen und Zeitpläne
+- **Szenen und Zeitpläne:** von dir angelegte Szenen, Automationen, Zeitpläne und Timer
 - **Zugangsdaten:** Tapo-Zugang (E-Mail und Passwort deines Tapo-Kontos, nur damit die App die Steckdosen im lokalen Netz ansprechen kann) und der APP_KEY deines eigenen Servers
-- **Server-Daten (nur mit eigenem Pi):** Sensor-Messwerte, Protokoll, Speicher- und Backup-Übersicht, Pi-hole-Statistik
-- **Einstellungen:** z. B. Design, Verbindungsmodus, Grenzwerte, Auswahl für die Uhr
+- **Server-Daten (nur mit eigenem Pi):** Verlauf der Pi-Temperatur, Protokoll, Speicher- und Backup-Übersicht, Pi-hole-Statistik
+- **Einstellungen:** z. B. Design, Verbindungsmodus
 - **Erinnerungen:** Erinnerungen (Abstände) und – nur auf dem Handy – Kaufdatum und Name der Backup-Festplatte
 
 Zugangsdaten werden auf dem Handy verschlüsselt gespeichert (Android Keystore). Alle Daten liegen im privaten App-Speicher, auf den andere Apps keinen Zugriff haben. Es gibt keine Konten und keine Anmeldung beim Entwickler.
@@ -41,7 +41,7 @@ Zugangsdaten werden auf dem Handy verschlüsselt gespeichert (Android Keystore).
 
 ## 6. Uhr-App (Wear OS)
 
-Die Domus-App für Wear-OS-Uhren erhält den Pi-Status, Geräte, Szenen und die gewählten Schnellschalter vom Handy über die Wearable Data Layer von Google (Bluetooth bzw. WLAN zwischen deinen eigenen Geräten). Befehle von der Uhr (z. B. Schalten) gehen den gleichen Weg zurück an das Handy, das sie ausführt. Die Daten werden nur auf der Uhr gespeichert.
+Die Domus-App für Wear-OS-Uhren erhält den Pi-Status, Geräte (mit laufenden Timern) und Szenen vom Handy über die Wearable Data Layer von Google (Bluetooth bzw. WLAN zwischen deinen eigenen Geräten). Befehle von der Uhr (z. B. Schalten) gehen den gleichen Weg zurück an das Handy, das sie ausführt. Die Daten werden nur auf der Uhr gespeichert.
 
 ## 7. Weitergabe
 
